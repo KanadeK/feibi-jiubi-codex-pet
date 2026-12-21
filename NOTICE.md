@@ -17,7 +17,7 @@ Kuro Games publishes [Guidelines for Derivative Works of Wuthering Waves](https:
 
 ## License scope
 
-The MIT License covers the original code and documentation contributed to this repository. It does not transfer or relicense third-party names, character designs, trademarks, or other protected material.
+The MITNC-1.0 License covers the original code and documentation contributed to this repository. It does not transfer or relicense third-party names, character designs, trademarks, or other protected material.
 
 ## Attribution or removal request
 

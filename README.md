@@ -107,4 +107,4 @@ Feibi Jiubi is an unofficial, non-commercial Codex Desktop pet package with nine
 
 ## License
 
-Original code and documentation are released under the [MIT License](LICENSE). Character names, recognizable character traits, and third-party rights are not relicensed. See [NOTICE.md](NOTICE.md).
+Original code and documentation are released under the [MITNC-1.0](LICENSE). Character names, recognizable character traits, and third-party rights are not relicensed. See [NOTICE.md](NOTICE.md).
